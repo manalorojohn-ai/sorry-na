@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Lora:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-pastel-bg text-gray-800 font-outfit overflow-x-hidden">
+
+    <!-- Subtle Particle Container -->
+    <div id="particles-js" class="fixed inset-0 pointer-events-none z-0"></div>
+
+    <main class="relative z-10 min-h-screen flex flex-col items-center justify-center px-4 py-20">
+
+        <!-- 1. Landing Section -->
+        <section id="section-1" class="section-content active text-center max-w-2xl flex flex-col items-center">
+            <h1 class="text-4xl md:text-5xl font-lora italic text-pastel-primary mb-4">Hi Ana, this is for you po.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 font-light mb-12">I made this to say sorry sincerely.</p>
+            <button
+                class="next-btn px-10 py-3 border-2 border-pastel-primary text-pastel-primary rounded-full hover:bg-pastel-primary hover:text-white transition-all duration-300 font-medium">
+                Next
+            </button>
+        </section>
+
+        <!-- 2. Apology Message -->
+        <section id="section-2" class="section-content text-center max-w-xl flex flex-col items-center">
+            <div class="bg-white/60 backdrop-blur-sm p-8 md:p-12 rounded-3xl shadow-soft border border-white/40 mb-10">
+                <p class="text-lg leading-relaxed text-gray-700 italic font-lora">
+                    "Sorry po talaga sa mga nagawa ko po sayo sana po mapatawad mo pa ako, alam ko naman po na malabo mo na ako bigyan pa ng chance, gusto ko lang po magkaayos na tayo, gusto ko lang din po sabihin na mahal na po talaga kita"
+                </p>
+            </div>
+            <button
+                class="next-btn px-10 py-3 border-2 border-pastel-primary text-pastel-primary rounded-full hover:bg-pastel-primary hover:text-white transition-all duration-300 font-medium">
+                Next
+            </button>
+        </section>
+
+        <!-- 3. Appreciation Section -->
+        <section id="section-3" class="section-content text-center max-w-xl flex flex-col items-center">
+            <div class="bg-white/60 backdrop-blur-sm p-8 md:p-12 rounded-3xl shadow-soft border border-white/40 mb-10">
+                <p class="text-lg leading-relaxed text-gray-700">
+                    "Pasensya na po kung naging insensitive ako sa mga nasabi at nagawa ko, hindi ko po intensyon na mapasama ang loob mo o maging uncomfortable ka.
+"
+                </p>
+            </div>
+            <button
+                class="next-btn px-10 py-3 border-2 border-pastel-primary text-pastel-primary rounded-full hover:bg-pastel-primary hover:text-white transition-all duration-300 font-medium">
+                Next
+            </button>
+        </section>
+
+        <!-- 4. Respect Section -->
+        <section id="section-4" class="section-content text-center max-w-xl flex flex-col items-center">
+            <div class="bg-white/60 backdrop-blur-sm p-8 md:p-12 rounded-3xl shadow-soft border border-white/40 mb-10">
+                <p class="text-lg leading-relaxed text-gray-700">
+                    "Na-appreciate ko po lahat ng oras na binigay mo sa akin, yung pakikinig mo, pag-update mo, at yung mga simpleng moments natin."
+                </p>
+            </div>
+            <button
+                class="next-btn px-10 py-3 border-2 border-pastel-primary text-pastel-primary rounded-full hover:bg-pastel-primary hover:text-white transition-all duration-300 font-medium">
+                Next
+            </button>
+        </section>
+
+        <!-- 5. Closing Section -->
+        <section id="section-5" class="section-content text-center max-w-2xl flex flex-col items-center pb-10">
+            <div class="mb-12">
+                <p class="text-xl font-light text-gray-600 mb-2">Take care always.</p>
+                <p class="text-2xl font-lora italic text-pastel-primary">— Rojohn</p>
+            </div>
+
+            <button id="thanksBtn"
+                class="px-8 py-3 bg-pastel-primary text-white rounded-full shadow-lg hover:bg-pastel-accent transition-all duration-300 transform hover:scale-105 active:scale-95 font-medium">
+                Sana maging okay ka po today. Ingat ka palagi
+            </button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
